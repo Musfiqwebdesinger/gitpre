@@ -1,3 +1,4 @@
 here is my git exercise 
 in line 3 there will be a conflict 
+branch 2 is changed
 here i add musfiq2
