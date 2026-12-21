@@ -1,0 +1,2 @@
+here is my git exercise 
+in line 3 there will be a conflict
